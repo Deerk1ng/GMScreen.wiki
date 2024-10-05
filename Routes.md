@@ -1,3 +1,4 @@
 ## API Routes
 
-![image](https://github.com/user-attachments/assets/d644bbf1-e98f-460e-9817-077123710845)
+![image](https://github.com/user-attachments/assets/ce8caeaa-008b-4c7f-8cf6-68091249dfe4)
+
