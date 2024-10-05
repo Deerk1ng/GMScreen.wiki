@@ -66,3 +66,15 @@ This website uses a combination of many languages, frameworks, and packages to c
    command to include the `--watch` flag. This flag will rebuild the __dist__
    folder whenever you change your code, keeping the production version up to
    date.
+
+## Features
+
+### Character Sheet
+
+### Campaign Events
+
+## Future Features
+* Campaign creation and invitations
+* GM Reference tables
+* Loot Tables and Encounter Tables
+* Wiki style World Atlas
