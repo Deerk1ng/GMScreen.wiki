@@ -14,7 +14,6 @@ This website uses a combination of many languages, frameworks, and packages to c
 * React
 * Redux
 * AWS 
-* [react-calendar](https://www.npmjs.com/package/react-calendar)
 
 ## Set Up
 ### Getting started
@@ -71,7 +70,19 @@ This website uses a combination of many languages, frameworks, and packages to c
 
 ### Character Sheet
 
-### Campaign Events
+### Events
+![image](https://github.com/user-attachments/assets/55f34428-4489-49cc-8d9b-d4289d12821a)
+---
+![image](https://github.com/user-attachments/assets/e6c2532c-3cc4-40dc-8006-c125abeb7f47)
+---
+![image](https://github.com/user-attachments/assets/d3fe268c-235c-4ed7-9425-4fe0a0595ff4)
+
+## Attend Event
+![image](https://github.com/user-attachments/assets/91eb569e-d59b-47a9-be4a-b3f200fa9476)
+---
+![image](https://github.com/user-attachments/assets/46c1ec7b-156c-4ba0-af2e-7603ab7a8c1c)
+---
+![image](https://github.com/user-attachments/assets/b69412fe-1d37-459a-8b63-88655a1b4402)
 
 ## Future Features
 * Campaign creation and invitations
