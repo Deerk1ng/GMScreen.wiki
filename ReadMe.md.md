@@ -68,21 +68,48 @@ This website uses a combination of many languages, frameworks, and packages to c
 
 ## Features
 
-### Character Sheet
-
 ### Events
+
 ![image](https://github.com/user-attachments/assets/55f34428-4489-49cc-8d9b-d4289d12821a)
+
+Users are automatically navigated to the events page once they've logged in. This page shows all upcoming events from any user on the site currently. A future campaigns feature will allow users to join groups and only see events those events 
+
 ---
+
 ![image](https://github.com/user-attachments/assets/e6c2532c-3cc4-40dc-8006-c125abeb7f47)
+
+Creating an event requires a chosen title/reason, the date(s) and times the event is running for, a brief description, and capacity which in the future will affect how many users can attend. 
+
 ---
 ![image](https://github.com/user-attachments/assets/d3fe268c-235c-4ed7-9425-4fe0a0595ff4)
 
+Creating an event will automatically list you as the Owner and you will be unable to update your attendance. Users are also able to edit and delete any events they have created.
+
 ## Attend Event
-![image](https://github.com/user-attachments/assets/91eb569e-d59b-47a9-be4a-b3f200fa9476)
+ ![image](https://github.com/user-attachments/assets/91eb569e-d59b-47a9-be4a-b3f200fa9476)
+
+Users can choose to attend any event or even place themselves as a maybe to try to save a spot
+
 ---
 ![image](https://github.com/user-attachments/assets/46c1ec7b-156c-4ba0-af2e-7603ab7a8c1c)
+
+Any user already attending can choose to rescind their RSVP. Unless they are an Owner of course!
+
 ---
 ![image](https://github.com/user-attachments/assets/b69412fe-1d37-459a-8b63-88655a1b4402)
+
+### Character Sheet
+Users have the ability to create a character. There are a few characters already provided for the demo account. Each character has a unique ability score set. In the future, users will be able to choose personalized equipment and spells to create a truly unique character. For now all equipment and many stats are preset based on class recommendations
+
+![image](https://github.com/user-attachments/assets/62db3d7d-90df-40ef-bb12-94e6bfa512dc)
+
+The character creation is split up into three separate pages. Navigating back and forth is possible between pages however the site wont let you move to the next page until all information is filled in and valid.
+
+![image](https://github.com/user-attachments/assets/c934fa39-3534-4411-973f-774d7d5cf0d8)
+![image](https://github.com/user-attachments/assets/85474def-1f67-4e94-bbf2-74ce68e9036a)
+![image](https://github.com/user-attachments/assets/549ffcb7-d558-40ba-a842-e85942b6f3b9)
+
+Once a character has been created, the page will navigate to the characters page with your newly created character selectable in the drop down menu.
 
 ## Future Features
 * Campaign creation and invitations
